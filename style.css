@@ -1,0 +1,343 @@
+/* ================================
+   CORES — mude aqui para personalizar
+   ================================ */
+:root {
+  --verde:        #4A90E2;
+  --branco:       #FFFFFF;
+  --areia:        #f5efe6;
+  --rosa:         #F09BBE;
+  --cinza:        #555555;
+}
+
+/* ================================
+   BASE
+   ================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--escuro);
+  line-height: 1.7;
+}
+
+/* ================================
+   MENU
+   ================================ */
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: var(--rosa);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  z-index: 1000;
+}
+
+.nav-titulo {
+  color: var(--branco);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--branco);
+}
+
+
+
+/* ================================
+   TOPO (HERO)
+   ================================ */
+.fundo {
+  /*
+    Para trocar a imagem de fundo, substitua a URL abaixo.
+    Dica: acesse unsplash.com, busque "Vitória ES" e copie o link da foto.
+  */
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('https://www.vidadeturista.com/wp-content/uploads/2020/07/ponte-vitoria-espirito-santo.jpg') center/cover no-repeat;
+
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.texto-fundo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.texto-fundo h1 span {
+  color: var(--verde-claro);
+}
+
+.texto-fundo p {
+  color: #ddd;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--rosa);
+  color: #fff;
+  padding: 14px 36px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--verde-claro);
+}
+
+/* ================================
+   SEÇÕES
+   ================================ */
+.section {
+  padding: 80px 20px;
+}
+
+.section-alt {
+  background-color: var(--areia);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  color: var(--verde);
+  margin-bottom: 8px;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--verde-claro);
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+.section-subtitulo {
+  color: var(--cinza);
+  margin-bottom: 40px;
+}
+
+/* ================================
+   HISTÓRIA
+   ================================ */
+.historia-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.historia-texto p {
+  margin-bottom: 16px;
+  color: var(--cinza);
+}
+
+.historia-fatos {
+  background-color: var(--verde);
+  color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.historia-fatos h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--verde-claro);
+}
+
+.historia-fatos ul {
+  list-style: none;
+}
+
+.historia-fatos li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.video-wrapper {
+  max-width: 750px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+ 
+.video-wrapper video {
+  width: 100%;
+  display: block;
+}
+
+/* ================================
+   CARDS
+   ================================ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;       /* ocupa toda a largura do card */
+  height: 200px;     /* altura fixa para todas as imagens ficarem iguais */
+  object-fit: cover; /* corta a imagem sem distorcer */
+  display: block;
+}
+
+.card-corpo {
+  padding: 20px;
+}
+
+.card-corpo h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.card-corpo p {
+  color: var(--cinza);
+  font-size: 0.92rem;
+}
+
+
+/* ================================
+   RODAPÉ
+   ================================ */
+.footer {
+  background-color: var(--rosa);
+  color: var(--branco);
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+ 
+.formulario input,
+.formulario textarea {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.95rem;
+}
+ 
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: var(--verde);
+}
+ 
+.formulario button {
+  padding: 14px;
+  background-color: var(--verde);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.avaliacao {
+  background-color: var(--areia);
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+}
+ 
+.avaliacao h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--verde);
+  margin-bottom: 8px;
+}
+ 
+.avaliacao p {
+  color: var(--cinza);
+  margin-bottom: 20px;
+}
+ 
+.estrelas {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+ 
+.estrela {
+  font-size: 2.8rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+}
+ 
+.estrela:hover,
+.estrela.ativa {
+  color: #f5a623;
+  transform: scale(1.2);
+}
+ 
+.avaliacao-texto {
+  font-weight: 700;
+  color: var(--escuro);
+  margin-bottom: 0 !important;
+}
